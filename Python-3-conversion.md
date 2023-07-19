@@ -1,14 +1,17 @@
-The Python3 conversion has been started and has been mostly done by Ashwin.
 
-Most menu items of xsconsole work as expected!
+Ashwin started working on the Python3 conversion of [xsconsole](https://github.com/xapi-project/xsconsole) already.
 
-The only parts which are not working yet are:
-- The function checking the root password (needs to be migrated to use e.g. python-pamela for PAM checks)
-  - Therefore, anything requiring authentication is not fully tested yet
-- The title bar of xsconsole (contains the Product name, time and Dom0 hostname) is not shown yet
-- The actions within the submenu "Disks and Storage Repositories"(to list, create, attach them) aren't working yet
+Depending on how further testing turns out, it may be mostly complete already. Missing parts:
+
+- The password check using pam needs an upate to a new library
+  - old pam libs are not maintained, use pamela
+    - https://github.com/FirefighterBlu3/python-pam was last updated more than one year ago
+    - https://pypi.org/project/pamela/
+      >  
+- The title bar (product, time, host) does not show
+- The actions within the submenu "Disks and Storage Repositories"(to list, create, attach them) are failing on a TypeError
 
 Once the password check is working, then we can test changing network and other menu items
-- (if auth is fixed then other errors can be fixed)
+- After the password check has been fixed, more code can be tested.
 
 
