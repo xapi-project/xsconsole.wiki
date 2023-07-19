@@ -1,4 +1,4 @@
-The Python3 conversion has been started and mostly done by Ashwin.
+The Python3 conversion has been started and has been mostly done by Ashwin.
 
 Most menu items of xsconsole work as expected!
 
