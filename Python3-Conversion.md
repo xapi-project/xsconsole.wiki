@@ -1,9 +1,8 @@
-
-Ashwin started working on the Python3 conversion of [xsconsole](https://github.com/xapi-project/xsconsole) already.
+I have been  working on the Python3 conversion of "github.com/xapi-project/xsconsole" before the latest change that was pushed this week.
 
 Depending on how further testing turns out, it may be mostly complete already. Missing parts:
 
-- The password check using pam needs an upate to a new library
+- The password check using pam needs an update to a new library
   - old pam libs are not maintained, use pamela
     - https://github.com/FirefighterBlu3/python-pam was last updated more than one year ago
     - https://pypi.org/project/pamela/
