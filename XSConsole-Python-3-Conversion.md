@@ -7,7 +7,6 @@ Package Info:
 2.After the conversion and changes to the code ,testing was done in XS8 stream.
 
 Version Info:
-# python3
 Python 3.6.8 (default, Nov 16 2020, 16:55:22)
 [GCC 4.8.5 20150623 (Red Hat 4.8.5-44)] on linux
 
