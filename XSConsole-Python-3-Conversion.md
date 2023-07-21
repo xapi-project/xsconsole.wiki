@@ -48,7 +48,7 @@ Code:Under  plugins-base/XSFeatureSRInfo.py
 
 For authentication issue we can think about using pamela  https://pypi.org/project/pamela/.
 
-Once Authentication issues is fixed ,we can continue testing other options to make sure it works as intended.
+Once Authentication issue is fixed ,we can continue testing other options to make sure it works as intended.
 
 
 
