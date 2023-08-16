@@ -1,4 +1,4 @@
-I have been working on the Python3 conversion of "github.com/xapi-project/xsconsole" to "github.com/xapi-project/xsconsole/tree/xsconsolepython3" . Repo xsconsolepython3 does not have latest changes done this week.
+I have been working on the Python3 conversion of "github.com/xapi-project/xsconsole" to "github.com/xapi-project/xsconsole/tree/xsconsolepython3" . Repo xsconsolepython3 does not have latest changes.
 
 Package Info:
 
