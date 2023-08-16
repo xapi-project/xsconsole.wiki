@@ -8,7 +8,7 @@ Package Info:
 
 Version Info:
 Python 3.6.8 (default, Nov 16 2020, 16:55:22)
-[GCC 4.8.5 20150623 (Red Hat 4.8.5-44)] on linux
+
 
 
 3.Things which are working as expected after conversion is provided below:
