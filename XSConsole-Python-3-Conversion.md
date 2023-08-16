@@ -4,7 +4,7 @@ Package Info:
 
 1.Python 2to3(2to3-3) converter. Note: Under certain condition 2to3 does not correct "Except" handling with the new syntax .
 
-2.After the conversion and changes to the code ,testing was done in XS8 stream.
+2.After the conversion and changes to the code;UI  testing was done.
 
 Version Info:
 Python 3.6.8 (default, Nov 16 2020, 16:55:22)
